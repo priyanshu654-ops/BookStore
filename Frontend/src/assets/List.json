@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "name": "Story Book",
+        "title": "Lorem ipsum dolor sit amet consectetur adipising elit",
+        "price": 0,
+        "category": "Free",
+        "image": "https://imgs.search.brave.com/fnnBKf13qQZwrdrKhjKaIwnHbMe_tZChOxEiYNj9uMA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9xdWJz/dHVkaW8uY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE5LzAz/LzEzLTFQcmlvcml0/aXppbmctV2ViLVVz/YWJpbGl0eS1ieS1K/YWtvYi1OaWVsc2Vu/LWFuZC1Ib2EtTG9y/YW5nZS5qcGc"
+    },
+    {
+        "id": 2,
+        "name": "Sports Book",
+        "title": "Lorem ipsum dolor sit amet consectetur adipising elit",
+        "price": 50,
+        "category": "Sports",
+        "image": "https://imgs.search.brave.com/fnnBKf13qQZwrdrKhjKaIwnHbMe_tZChOxEiYNj9uMA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9xdWJz/dHVkaW8uY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE5LzAz/LzEzLTFQcmlvcml0/aXppbmctV2ViLVVz/YWJpbGl0eS1ieS1K/YWtvYi1OaWVsc2Vu/LWFuZC1Ib2EtTG9y/YW5nZS5qcGc"
+    },
+    {
+        "id": 3,
+        "name": "Music Book",
+        "title": "Lorem ipsum dolor sit amet consectetur adipising elit",
+        "price": 100,
+        "category": "Music",
+        "image": "https://imgs.search.brave.com/fnnBKf13qQZwrdrKhjKaIwnHbMe_tZChOxEiYNj9uMA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9xdWJz/dHVkaW8uY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE5LzAz/LzEzLTFQcmlvcml0/aXppbmctV2ViLVVz/YWJpbGl0eS1ieS1K/YWtvYi1OaWVsc2Vu/LWFuZC1Ib2EtTG9y/YW5nZS5qcGc"
+    },
+    {
+        "id": 4,
+        "name": "Adventure Book",
+        "title": "Lorem ipsum dolor sit amet consectetur adipising elit",
+        "price": 10,
+        "category": "Free",
+        "image": "https://imgs.search.brave.com/fnnBKf13qQZwrdrKhjKaIwnHbMe_tZChOxEiYNj9uMA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9xdWJz/dHVkaW8uY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE5LzAz/LzEzLTFQcmlvcml0/aXppbmctV2ViLVVz/YWJpbGl0eS1ieS1K/YWtvYi1OaWVsc2Vu/LWFuZC1Ib2EtTG9y/YW5nZS5qcGc"
+    },
+    {
+        "id": 5,
+        "name": "Comedy Book",
+        "title": "Lorem ipsum dolor sit amet consectetur adipising elit",
+        "price": 20,
+        "category": "Entertainment",
+        "image": "https://imgs.search.brave.com/fnnBKf13qQZwrdrKhjKaIwnHbMe_tZChOxEiYNj9uMA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9xdWJz/dHVkaW8uY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE5LzAz/LzEzLTFQcmlvcml0/aXppbmctV2ViLVVz/YWJpbGl0eS1ieS1K/YWtvYi1OaWVsc2Vu/LWFuZC1Ib2EtTG9y/YW5nZS5qcGc"
+    },
+    {
+        "id": 6,
+        "name": "History Book",
+        "title": "Lorem ipsum dolor sit amet consectetur adipising elit",
+        "price": 35,
+        "category": "Free",
+        "image": "https://imgs.search.brave.com/fnnBKf13qQZwrdrKhjKaIwnHbMe_tZChOxEiYNj9uMA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9xdWJz/dHVkaW8uY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE5LzAz/LzEzLTFQcmlvcml0/aXppbmctV2ViLVVz/YWJpbGl0eS1ieS1K/YWtvYi1OaWVsc2Vu/LWFuZC1Ib2EtTG9y/YW5nZS5qcGc"
+    },
+    {
+        "id": 7,
+        "name": "Science Book",
+        "title": "Lorem ipsum dolor sit amet consectetur adipising elit",
+        "price": 40,
+        "category": "Free",
+        "image": "https://imgs.search.brave.com/fnnBKf13qQZwrdrKhjKaIwnHbMe_tZChOxEiYNj9uMA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9xdWJz/dHVkaW8uY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE5LzAz/LzEzLTFQcmlvcml0/aXppbmctV2ViLVVz/YWJpbGl0eS1ieS1K/YWtvYi1OaWVsc2Vu/LWFuZC1Ib2EtTG9y/YW5nZS5qcGc"
+    }
+]
